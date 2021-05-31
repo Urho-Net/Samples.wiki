@@ -6,7 +6,7 @@
 * cd Urho.Net
 * ./configure.sh (on Windows it's configure.bat)
 
-### Updating Urho.Net
+### Updating Urho.Net with the latest modifications and fixes
 * cd "to the Urho.Net folder"
 * git pull origin 
 
